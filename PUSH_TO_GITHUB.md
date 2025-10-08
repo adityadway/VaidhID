@@ -17,7 +17,8 @@ Your VaidhID project is now committed and ready to push to GitHub!
 1. **Go to GitHub**: https://github.com/new
 
 2. **Repository Details**:
-   - **Name**: `VaidhID` (or `VaidhID-Blockchain-Identity`)
+   - **Name**: `VaidhID`
+   - **Description**: `🔐 Blockchain-based digital identity solution with dynamic ID rotation and department-specific access control for India`
    - **Description**: 
      ```
      🔐 Blockchain-based digital identity solution with dynamic ID rotation, triple-layer encryption, and department-specific access control for India
